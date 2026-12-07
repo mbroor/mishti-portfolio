@@ -21,14 +21,14 @@
     educationPrevious: {text:"Mishti earned her B.S. in Biomedical Engineering from the University of Illinois Chicago in May 2026, graduating magna cum laude.",source:["Education",url.about]},
     duration: {text:"As of October 2026, her published laboratory research roles span March 2025 through the present, about 1 year and 7 months. She conducted EEG research at UIC from March 2025 to August 2026 and began graduate research in Northwestern's Kimchi Lab in September 2026. These are overlapping academic experiences, not a claim of full-time industry employment.",source:["Experience",url.experience]},
     availability: {text:"Mishti is currently a graduate student and researcher at Northwestern. Her public portfolio does not confirm whether she is actively available for internships, full-time roles, consulting, or collaborations. If you have a specific professional opportunity, you can contact her directly with the role, timing, and your preferred reply address.",source:["Experience",url.experience],inquiry:true},
-    forge: {text:"Mishti is participating in Northwestern FORGE's ongoing team project on brain sensing in smart glasses and earbuds. The project is planning a benchmark comparing full-cap EEG with simulated sparse glasses and ear electrode configurations. It is ongoing: there are no final model results or device prototype to report yet.",source:["FORGE project","research-projects.html#forge"]},
+    forge: {text:"Mishti’s Northwestern FORGE team compared electrode layouts across eight public EEG datasets and nine task versions. She used linear discriminant analysis for the mental workload comparison. Four glasses-like scalp electrodes reached 85.4% accuracy per recording versus 90.6% with all 14 electrodes. The final poster and team results are on the project page.",source:["FORGE project","research-projects.html#forge"]},
 
     overview: {
       text: "Mishti Broor is a biomedical engineering master's student at Northwestern University. Her background includes EEG electrode design, CAD and 3D printing, human-subject studies, neural-signal analysis, and medical-device prototyping. She now works on improvements to a wearable clinical EEG system in Northwestern's Kimchi Lab.",
       source: ["About Me", url.about]
     },
     current: {
-      text: "Yes. As of October 2026, Mishti is working as a Graduate Student Researcher in the Kimchi Lab at Northwestern University Feinberg School of Medicine. She is helping refine a wearable clinical EEG system, with work involving encapsulation, electrode positioning and scalp contact, and prototype testing for more reliable clinical use. The project is ongoing; she is not claiming a finished commercial device.",
+      text: "Yes. Mishti is a Graduate Student Researcher in the Kimchi Lab at Northwestern University Feinberg School of Medicine. She redesigned a silicone casting mold in Fusion 360 for a wearable clinical EEG prototype and checked EEG acquisition and motion-sensor output at the bench.",
       source: ["Experience", url.experience]
     },
     eeg: {
