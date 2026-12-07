@@ -184,6 +184,8 @@ a:focus-visible { outline:2px solid #98596a; outline-offset:4px; }
 .rp-photo img{display:block;width:100%;height:210px;object-fit:cover;max-width:100%}
 .rp-photo.rp-primary img{height:clamp(270px,30vw,390px);object-fit:contain;background:#e7dad1}
 .rp-photo.rp-chart img{height:auto;max-height:400px;object-fit:contain;background:#fff}
+.rp-poster a{display:block}
+.rp-photo.rp-poster img{height:auto}
 .rp-photo figcaption{font-size:14px;color:#735959;padding:11px 14px;line-height:1.3}
 .rp-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:13px}
 .rp-photo-pair .rp-photo img{height:155px}
