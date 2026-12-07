@@ -28,7 +28,7 @@
       source: ["About Me", url.about]
     },
     current: {
-      text: "Yes. Mishti is a Graduate Student Researcher in the Kimchi Lab at Northwestern University Feinberg School of Medicine. She redesigned a silicone casting mold in Fusion 360 for a wearable clinical EEG prototype and checked EEG acquisition and motion-sensor output at the bench.",
+      text: "Yes. Mishti is a Graduate Student Researcher in the Kimchi Lab at Northwestern University Feinberg School of Medicine. She designs and tests wearable EEG technology for use in clinical settings.",
       source: ["Experience", url.experience]
     },
     eeg: {
@@ -64,7 +64,7 @@
       source: ["Skills", url.skills]
     },
     bioelectronics: {
-      text: "Mishti is actively working on wearable clinical EEG hardware in Northwestern's Kimchi Lab. Her work includes encapsulation design, electrode positioning, prototype modifications, and reliable scalp contact. She's also developing more electronics-focused skills in biosignal acquisition and embedded systems. These ongoing device responsibilities are distinct from analog front-end and PCB projects she hasn't yet claimed as completed.",
+      text: "Mishti is actively working on wearable clinical EEG hardware in Northwestern's Kimchi Lab. Her work focuses on device design and testing. She's also developing more electronics-focused skills in biosignal acquisition and embedded systems. These ongoing device responsibilities are distinct from analog front-end and PCB projects she hasn't yet claimed as completed.",
       source: ["Skills", url.skills]
     },
     publications: {
