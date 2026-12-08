@@ -76,7 +76,7 @@
       source: ["Technical Blogs", url.writing]
     },
     leadership: {
-      text: "At Northwestern, Mishti serves as Junior Academic Chair for the Biomedical Engineering Graduate Student Society and as Event Co-Director for the Graduate International Student Association. Both roles are listed in her professional experience.",
+      text: "At Northwestern, Mishti serves as Professional Development Chair for Grad SWE, Junior Academic Chair for the Biomedical Engineering Graduate Student Society (BMEGS), and Event Co-Director for the Graduate International Student Association (G-ISA).",
       source: ["Experience", url.experience]
     },
     awards: {
@@ -129,7 +129,7 @@
       source: ["Technical Blogs", url.writing]
     },
     leadershipDetail: {
-      text: "At Northwestern, Mishti holds two student leadership positions: Junior Academic Chair in the Biomedical Engineering Graduate Student Society (BMEGS) and Event Co-Director in the Graduate International Student Association (G-ISA).",
+      text: "At Northwestern, Mishti serves as Professional Development Chair for Grad SWE, Junior Academic Chair for the Biomedical Engineering Graduate Student Society (BMEGS), and Event Co-Director for the Graduate International Student Association (G-ISA).",
       source: ["Experience", url.experience]
     },
     designConcepts: {
@@ -162,7 +162,7 @@
     ["publications", /\b(publication|published|publish|paper|papers|preprint|manuscript|biorxiv|plos|sfn|society for neuroscience|poster|conference|journal|accepted paper|peer review)\b/],
     ["awards", /\b(awards?|prize|recognition|honors?|won|first place|fourth place|magna cum laude)\b/],
     ["education", /\b(education|degree|degrees|university|college|school|studied|study|studies|studying|student|study at|attends|graduat(?:e|ed|ion|ing)|academic background|major|northwestern vs uic|masters|master s|bachelor)\b/],
-    ["leadershipDetail", /\b(leadership|student society|student association|bmegs|g isa|academic chair|event co director|event director)\b/],
+    ["leadershipDetail", /\b(leadership|student society|student association|grad swe|society of women engineers|professional development chair|bmegs|g isa|gisa|academic chair|event co director|event director)\b/],
     ["clinical", /\b(clinical immersion|ophthalmology|clinician interviews|r25|clinical needs|surgical team|clinical workflow)\b/],
     ["spinal", /\b(spinal|cerebrospinal|csf|subarachnoid|in vitro|fluid flow|spine|engineering expo)\b/],
     ["teaching", /\b(math peer|peer learning assistant|math tutor|tutoring|teaching mathematics|math teaching)\b/],
