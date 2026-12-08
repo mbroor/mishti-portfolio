@@ -15,7 +15,7 @@ const pages = [
   'my-artwork.html',
   'ask-about-mishti.html',
 ];
-const legacyPages = {'about-me.html':'/#about','skills.html':'/experience.html#skills','resume.html':'https://drive.google.com/file/d/1G_Ssr0d5Gii7ro_BA77Bx_fRt_DBN7I6/view?usp=drivesdk'};
+const legacyPages = {'about-me.html':'/#about','skills.html':'/experience.html#skills','resume.html':'/docs/mishti-broor-resume.pdf'};
 const staticFiles = ['site.js', 'theme.css', 'mb-chat.js', 'mb-chat.css'];
 const prettyRedirects = ['about-me', 'research-projects', 'experience', 'technical-blogs', 'skills', 'resume', 'my-artwork', 'ask-about-mishti'];
 

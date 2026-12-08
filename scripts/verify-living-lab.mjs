@@ -76,11 +76,11 @@ for (const script of [...home.matchAll(/<script(?: [^>]*)?>([\s\S]*?)<\/script>/
 }
 assert(home.includes('id="about"') && home.includes('home-education'), 'Merged personal background missing');
 assert(home.includes('research-projects.html#sfn'), 'Homepage SfN feature missing');
-assert(home.includes('https://drive.google.com/file/d/1G_Ssr0d5Gii7ro_BA77Bx_fRt_DBN7I6/view?usp=drivesdk'), 'Direct résumé link missing');
+assert(home.includes('/docs/mishti-broor-resume.pdf'), 'Direct résumé link missing');
 assert(read('experience.html').includes('id="skills"'), 'Merged technical skills missing');
 assert(read('about-me.html').includes('/#about'), 'About redirect missing');
 assert(read('skills.html').includes('/experience.html#skills'), 'Skills redirect missing');
-assert(read('resume.html').includes('drive.google.com/file/d/'), 'Résumé redirect missing');
+assert(read('resume.html').includes('url=/docs/mishti-broor-resume.pdf'), 'Résumé redirect missing');
 assert(researchPage.includes('id="sfn"') && researchPage.includes('PSTR159.03'), 'SfN presentation record missing');
 for(const photo of ['poster','discussion','poster-audience','team','bci-panel','bci-session','lecture']){
   const asset='images/sfn/'+photo+'.webp';
@@ -90,7 +90,8 @@ for(const photo of ['poster','discussion','poster-audience','team','bci-panel','
 for(const page of pages){
   const html=read(page);
   const nav=html.match(/<nav class="navigation"[^>]*>([\s\S]*?)<\/nav>/)?.[1]||'';
-  assert(nav.includes('>Writing</a>') && nav.includes('>Artwork</a>') && nav.includes('nav-resume'),'Consolidated navigation missing on '+page);
+  assert(nav.includes('href="/docs/mishti-broor-resume.pdf"'), 'Updated résumé link missing on '+page);
+ assert(nav.includes('>Writing</a>') && nav.includes('>Artwork</a>') && nav.includes('nav-resume'),'Consolidated navigation missing on '+page);
   assert(!nav.includes('about-me.html') && !nav.includes('skills.html') && !nav.includes('class="more"'),'Redundant navigation on '+page);
 }
 assert(home.includes('data-precision-card'), 'Scroll interaction missing');
