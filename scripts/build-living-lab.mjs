@@ -16,7 +16,7 @@ const pages = [
   'ask-about-mishti.html',
 ];
 const legacyPages = {'about-me.html':'/#about','skills.html':'/experience.html#skills','resume.html':'/docs/mishti-broor-resume.pdf'};
-const staticFiles = ['site.js', 'theme.css', 'mb-chat.js', 'mb-chat.css'];
+const staticFiles = ['site.js', 'theme.css', 'mb-chat.js', 'mb-chat.css', 'cad-gallery.js'];
 const prettyRedirects = ['about-me', 'research-projects', 'experience', 'technical-blogs', 'skills', 'resume', 'my-artwork', 'ask-about-mishti'];
 
 function write(relative, contents) {
@@ -53,7 +53,7 @@ function migrateText(contents, filename) {
 
 fs.rmSync(output, { recursive: true, force: true });
 fs.mkdirSync(output, { recursive: true });
-for (const folder of ['images', 'docs']) {
+for (const folder of ['images', 'docs', 'models']) {
   const from = path.resolve('public', folder);
   if (fs.existsSync(from)) fs.cpSync(from, path.join(output, folder), { recursive: true });
 }

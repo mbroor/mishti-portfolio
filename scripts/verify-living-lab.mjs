@@ -35,6 +35,17 @@ for(let n=1;n<=22;n++){
   assert(fs.existsSync(path.join(out,image)), 'Missing artwork: '+image);
 }
 const researchPage=read('research-projects.html');
+assert(researchPage.includes('id="eeg-cad"') && researchPage.includes('cad-gallery.js?v=20261227-cad'), 'Electrode CAD gallery missing');
+assert((researchPage.match(/data-cad-model="/g)||[]).length===6, 'Expected all six electrode configurations');
+for(const slug of ['natural-unbraided','braided-short','braided-medium','braided-long','braided-extra-long','natural-twists']){
+  const glb=path.join(out,'models','eeg-cad',slug+'.glb');
+  const render=path.join(out,'images','eeg-cad',slug+'.webp');
+  assert(fs.existsSync(glb)&&fs.existsSync(render),'Missing CAD model or render: '+slug);
+  const bytes=fs.readFileSync(glb);
+  assert(bytes.toString('ascii',0,4)==='glTF'&&bytes.readUInt32LE(4)===2&&bytes.readUInt32LE(8)===bytes.length,'Invalid GLB: '+slug);
+  assert(researchPage.includes('/models/eeg-cad/'+slug+'.glb'),'Missing CAD selector: '+slug);
+}
+assert(fs.existsSync(path.join(out,'cad-gallery.js')),'CAD gallery script not deployed');
 assert(researchPage.includes('id="forge"'), 'FORGE project section not found');
 assert(researchPage.includes('A Wearable-Centric EEG Benchmark'), 'FORGE project title missing');
 assert(researchPage.includes('85.4%') && researchPage.includes('90.6%'), 'FORGE workload comparison missing');
