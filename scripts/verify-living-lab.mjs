@@ -84,6 +84,10 @@ assert(home.includes('homepage-hero-refinement') && home.includes('background-co
 assert(!home.includes('Turning neural engineering into'), 'Old EEG-specific headline remains');
 assert(!home.includes('Designing for better scalp contact.'), 'Old EEG-specific focus card remains');
 assert((home.match(/data-precision-card(?=\s)/g)||[]).length===4, 'Expected four scroll-focus portfolio areas');
+assert(!home.includes('focus-editorial-sheet') && !home.includes('focus-document-sheet'), 'Placeholder writing or résumé graphic remains');
+assert(home.includes('Meta Neural Band, demystified') && home.includes('Inside Muse S Athena') && home.includes('Oura Ring Gen 4'), 'Selected technical writing missing');
+assert(home.includes('1st</strong>') && home.includes('4th overall among 200+ projects'), 'Verified engineering achievement missing');
+assert(home.includes('href="experience.html">View experience</a>'), 'Experience action missing');
 for (const page of ['research-projects.html','experience.html','technical-blogs.html','my-artwork.html']) {
  assert(home.includes('href="'+page+'"'), 'Missing homepage section link: '+page);
 }
