@@ -58,6 +58,16 @@ const eegPage=read('research-projects.html');
 assert(eegPage.includes('With my coauthor and Sparky, UIC’s mascot.'), 'Missing UIC mascot caption');
 assert(eegPage.includes('At CAURS with my coauthor and PI'), 'Missing CAURS caption');
 const home=read('index.html');
+const projectGrid=home.match(/<div class="home-project-grid">([\s\S]*?)<\/div><div class="page-links">/)?.[1]||'';
+for(const id of ['eeg','forge','spinal','decoding']){
+  const card=projectGrid.match(new RegExp('<a href="research-projects\\.html#'+id+'"[^>]*>([\\s\\S]*?)<\\/a>'))?.[1]||'';
+  assert(card.includes('<img '), 'Featured project requires a visual: '+id);
+}
+for(const asset of ['images/forge-eeg-poster.webp','images/motor-imagery-csp-patterns.png','images/motor-imagery-accuracy.png']){
+  assert(fs.existsSync(path.join(out,asset)), 'Featured project image missing: '+asset);
+  assert(projectGrid.includes('/'+asset), 'Featured image not displayed: '+asset);
+}
+
 const ogImage = '<meta property="og:image" content="https://mishtibroor.com/images/eeg-poster-solo.jpeg"';
 assert(home.includes(ogImage), 'Homepage must use the solo presentation photo for social preview');
 assert(home.includes('name="twitter:image" content="https://mishtibroor.com/images/eeg-poster-solo.jpeg"'), 'Twitter preview image missing');

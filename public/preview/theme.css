@@ -500,3 +500,33 @@ button:focus-visible,summary:focus-visible{outline:2px solid #925e67;outline-off
 @media(prefers-reduced-motion:reduce){
   .page-links a,.exp-links a,.rp-link,.home-project-action,.article-row a{transition:none}
 }
+
+
+/* Featured project previews use equal 16:9 image areas. */
+.home-project-grid .home-project-forge-image{
+  object-position:center 73%;
+}
+.home-project-grid .home-project-bci-preview{
+  display:grid;
+  grid-template-rows:minmax(0, .36fr) minmax(0, .64fr);
+  gap:6px;
+  width:100%;
+  aspect-ratio:16/9;
+  box-sizing:border-box;
+  margin:0;
+  padding:10px 14px;
+  overflow:hidden;
+  background:#fff;
+  flex:none;
+}
+.home-project-grid .home-project-bci-preview img{
+  width:100%;
+  height:100%;
+  min-height:0;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:540px){
+  .home-project-grid .home-project-bci-preview{padding:7px 10px;gap:4px}
+}
