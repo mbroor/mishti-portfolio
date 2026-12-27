@@ -327,8 +327,8 @@
     '<div class="mb-header">' +
       '<span class="mb-avatar">' + icon.sparkle + '</span>' +
       '<div class="mb-header-title"><strong>Ask about Mishti</strong><span>Professional portfolio guide</span></div>' +
-      '<a class="mb-expand" href="ask-about-mishti.html" title="Open full-page chat" aria-label="Open full-page chat">↗</a>' +
-      '<button type="button" class="mb-header-action mb-restart" title="Start a new chat" aria-label="Clear conversation">' + icon.reset + '</button>' +
+      '<a class="mb-expand" href="ask-about-mishti.html" title="Open full-page chat" aria-label="Open full-page chat">Full page</a>' +
+      '<button type="button" class="mb-header-action mb-restart" title="Start a new chat" aria-label="Clear conversation">New</button>' +
       (pageMode ? "" : '<button type="button" class="mb-header-action mb-close" title="Close chat" aria-label="Close chat">' + icon.close + '</button>') +
     '</div>' +
     '<div class="mb-history" aria-label="Chat messages">' +
@@ -340,10 +340,10 @@
       '<form class="mb-compose" autocomplete="off">' +
         '<label class="mb-visually-hidden" for="mb-chat-input">Ask a professional question about Mishti</label>' +
         '<textarea id="mb-chat-input" rows="1" maxlength="300" placeholder="Ask about Mishti’s professional work…" required></textarea>' +
-        '<button type="submit" class="mb-send" title="Send message" aria-label="Send message" disabled>' + icon.send + '</button>' +
+        '<button type="submit" class="mb-send" title="Send message" aria-label="Send message" disabled>Send</button>' +
       '</form>' +
       '<div class="mb-inquiry" hidden><strong>Ask Mishti directly</strong><p>Have a specific professional question? Prepare an email so she can reply personally.</p>' +
-      '<form class="mb-inquiry-form"><label>Your name <input name="name" maxlength="100" required autocomplete="name"></label><label>Your email <input type="email" name="email" maxlength="150" required autocomplete="email"></label><label>Question <textarea name="question" maxlength="1500" rows="3" required></textarea></label><button type="submit">Open email draft ↗</button></form>' +
+      '<form class="mb-inquiry-form"><label>Your name <input name="name" maxlength="100" required autocomplete="name"></label><label>Your email <input type="email" name="email" maxlength="150" required autocomplete="email"></label><label>Question <textarea name="question" maxlength="1500" rows="3" required></textarea></label><button type="submit">Open email draft</button></form>' +
       '<p class="mb-inquiry-note">Your email app opens a draft. Please press Send there. This website does not collect or store submissions.</p></div>' +
       '<p class="mb-disclaimer">Professional topics only · Curated answers · Runs in your browser</p>' +
     '</div>' +
@@ -430,7 +430,7 @@
       const source = document.createElement("a");
       source.className = "mb-source";
       source.href = result.source[1];
-      source.textContent = result.source[0] + " ↗";
+      source.textContent = result.source[0];
       source.setAttribute("aria-label", "Read source: " + result.source[0]);
       target.bubble.append(source);
     }

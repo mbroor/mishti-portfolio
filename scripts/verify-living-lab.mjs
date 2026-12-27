@@ -18,6 +18,8 @@ for(const page of pages) {
   assert(html.includes('https://mishtibroor.com/'), 'Missing canonical metadata ' + page);
   assert(!html.includes('/mishti-portfolio/'), 'Legacy project base path in ' + page);
   assert(html.includes('mb-chat.js'), 'Professional chat missing on ' + page);
+  assert(!/[↗↓→⟶←↑]/.test(html), 'Decorative arrow remains on ' + page);
+  assert(html.includes('theme.css?v=20261227-arrowfree'), 'Updated action stylesheet missing on ' + page);
   const attrs = [...html.matchAll(/(?:href|src|data-art)="([^"]+)"/g)].map(m=>m[1]);
   for(let value of attrs) {
     if(value.startsWith('#')||/^(?:https?:|mailto:|tel:|data:)/i.test(value))continue;
@@ -113,6 +115,10 @@ assert(read('CNAME').trim()==='mishtibroor.com','Domain metadata missing');
 const {execFileSync}=await import('node:child_process');
 execFileSync(process.execPath,['scripts/test-chat-professional.mjs'],{stdio:'inherit'});
 const chatPage=read('mb-chat.js');
+assert(!/[↗↓→⟶←↑]/.test(chatPage), 'Decorative arrow remains in chat labels');
+assert(chatPage.includes('>Full page</a>') && chatPage.includes('>Send</button>') && chatPage.includes('>Open email draft</button>'), 'Text-first chat labels missing');
+assert(read('theme.css').includes('--action-light:#e7d6ce') && read('theme.css').includes('--action-dark:#593943'), 'Shared highlight styles missing');
+assert((read('my-artwork.html').match(/<b aria-hidden="true">View<\/b>/g)||[]).length===22, 'Artwork cards need clear View labels');
 assert(chatPage.includes('mailto:mishtibroor2028@u.northwestern.edu'), 'Missing visitor email draft path');
 assert(chatPage.includes('mb-inquiry-form'), 'Missing professional inquiry form');
 console.log('Living Lab build passed '+assertions+' link, page, art, and domain checks.');
