@@ -530,3 +530,60 @@ button:focus-visible,summary:focus-visible{outline:2px solid #925e67;outline-off
 @media(max-width:540px){
   .home-project-grid .home-project-bci-preview{padding:7px 10px;gap:4px}
 }
+
+
+/* Responsive footer: the copyright is a separate row, not a flex item. */
+footer.sitefoot{
+  display:block;
+  box-sizing:border-box;
+  width:100%;
+  padding:48px 0 104px;
+}
+.sitefoot>.frame{
+  width:min(calc(100% - 50px),1230px);
+  margin-inline:auto;
+  box-sizing:border-box;
+}
+.sitefoot>.footrow{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:22px 32px;
+  margin-top:0;
+  margin-bottom:0;
+}
+.sitefoot>.footrow>div{
+  flex:1 1 285px;
+  min-width:0;
+}
+.sitefoot>.footrow p{
+  margin:5px 0 0;
+  overflow-wrap:break-word;
+}
+.sitefoot>.footrow nav{
+  flex:0 1 auto;
+  min-width:0;
+  max-width:100%;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:flex-end;
+  gap:10px;
+  margin:0;
+}
+.sitefoot>.footfine{
+  display:block;
+  margin:26px auto 0;
+  padding-top:15px;
+  line-height:1.5;
+}
+@media(max-width:780px){
+  footer.sitefoot{padding:38px 0 88px}
+  .sitefoot>.footrow{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+  .sitefoot>.footrow nav{justify-content:flex-start}
+  .sitefoot>.footfine{margin-top:22px}
+}
+@media(max-width:540px){
+  .sitefoot>.frame{width:calc(100% - 34px)}
+}
