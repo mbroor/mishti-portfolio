@@ -35,6 +35,9 @@ for(let n=1;n<=22;n++){
   assert(fs.existsSync(path.join(out,image)), 'Missing artwork: '+image);
 }
 const researchPage=read('research-projects.html');
+assert(researchPage.includes('id="eeg-prototypes"')&&researchPage.includes('/images/eeg-attachments-in-use.jpg'),'Physical EEG prototype visual missing');
+assert(fs.existsSync(path.join(out,'images','eeg-attachments-in-use.jpg')),'Missing fabricated electrode figure');
+assert(researchPage.indexOf('id="eeg-cad"')<researchPage.indexOf('id="eeg-prototypes"'),'CAD gallery must precede physical prototype evidence');
 assert(researchPage.includes('id="eeg-cad"') && researchPage.includes('cad-gallery.js?v=20261227-cad'), 'Electrode CAD gallery missing');
 assert((researchPage.match(/data-cad-model="/g)||[]).length===6, 'Expected all six electrode configurations');
 for(const slug of ['natural-unbraided','braided-short','braided-medium','braided-long','braided-extra-long','natural-twists']){

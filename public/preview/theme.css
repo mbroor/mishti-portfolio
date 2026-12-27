@@ -818,3 +818,28 @@ footer.sitefoot{
   .cad-option strong{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.cad-option{transition:none}}
+
+
+/* Physical prototypes: an evidence-led continuation of the interactive CAD gallery. */
+.eeg-prototype-section{
+  margin:0 0 44px;
+  padding:clamp(20px,3vw,37px);
+  border:1px solid #c8b4a8;
+  border-radius:5px;
+  background:#f5eee5;
+  scroll-margin-top:95px;
+}
+.eeg-prototype-heading{max-width:860px;margin:0 0 23px}
+.eeg-prototype-heading .rp-eyebrow{margin:0 0 9px}
+.eeg-prototype-heading h3{font-size:clamp(30px,4vw,48px);font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:0 0 11px}
+.eeg-prototype-heading p:last-child{font-size:clamp(16px,1.5vw,19px);line-height:1.45;color:#6e504d;margin:0}
+.eeg-prototype-figure{margin:0;background:#fffaf4;border:1px solid #d4c0b5;border-radius:4px;overflow:hidden}
+.eeg-prototype-figure>a{display:block;background:white;cursor:zoom-in}
+.eeg-prototype-figure img{width:100%;height:auto;display:block;object-fit:contain}
+.eeg-prototype-figure figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 18px;padding:15px 18px;color:#765650;font-size:14px;line-height:1.45}
+.eeg-prototype-figure figcaption>span{flex:1 1 300px}
+.eeg-prototype-figure figcaption strong{font-weight:600;color:#43262e}
+.eeg-prototype-image-link:any-link{display:inline-flex;align-items:center;justify-content:center;background:#e7d6ce;color:#43262e!important;border:0!important;border-radius:4px;padding:9px 13px!important;text-decoration:none!important;min-height:40px;white-space:nowrap}
+.eeg-prototype-image-link:hover{background:#d8beb3}
+.cad-gallery{scroll-margin-top:95px}
+@media(max-width:500px){.eeg-prototype-section{padding:15px;margin-bottom:34px}.eeg-prototype-heading h3{font-size:34px}.eeg-prototype-figure figcaption{padding:12px;font-size:13px}}
