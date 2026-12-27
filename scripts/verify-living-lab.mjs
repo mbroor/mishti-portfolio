@@ -63,7 +63,12 @@ assert(home.includes('property="og:url" content="https://mishtibroor.com/"'), 'C
 assert(home.includes('og:image:alt'), 'Social image alternative text missing');
 assert(home.includes('src="/images/eeg-poster-solo.jpeg" alt="Mishti Broor presenting'), 'Featured image still shows group');
 assert(fs.existsSync(path.join(out,'images','eeg-poster-solo.jpeg')), 'Social preview photo missing from build');
-assert(home.includes('Engineering with curiosity, <em>and people in mind.</em>'), 'Personal portfolio introduction missing');
+assert(home.includes("Before the data, there's a device. <em>Before the device, there's a person.</em>"), 'Personal portfolio headline missing');
+assert(home.includes("Hi, I'm Mishti, a biomedical engineering master's student at Northwestern. I work across neural sensing, bioelectronics, and medical device development."), 'Personal portfolio introduction missing');
+const heroLinks=home.match(/<div class="hero-links">([\s\S]*?)<\/div>/)?.[1]||'';
+assert(heroLinks.includes('href="research-projects.html">Explore my work</a>') && heroLinks.includes('href="#about">Get to know me</a>') && heroLinks.includes('>Résumé</a>'), 'Homepage highlighted navigation labels missing');
+assert(!/[↗↓→⟶]/.test(heroLinks), 'Unexpected arrows in homepage hero navigation');
+assert(home.includes('homepage-hero-refinement') && home.includes('background-color: #593943'), 'Highlighted homepage link styling missing');
 assert(!home.includes('Turning neural engineering into'), 'Old EEG-specific headline remains');
 assert(!home.includes('Designing for better scalp contact.'), 'Old EEG-specific focus card remains');
 assert((home.match(/data-precision-card(?=\s)/g)||[]).length===4, 'Expected four scroll-focus portfolio areas');
