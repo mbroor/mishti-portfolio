@@ -161,6 +161,32 @@ a:focus-visible {
   outline: 2px solid #925e67 !important;
   outline-offset: 4px;
 }
+</style>
+<style id="homepage-hero-refinement">
+.hero h1 {
+  font-size: clamp(44px, 6.2vw, 92px);
+  line-height: 1;
+  letter-spacing: -.055em;
+  max-width: 1050px;
+}
+.hero h1 em { display: block; margin-top: .08em; }
+.hero .hero-links { gap: 12px; }
+.hero .hero-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 11px 16px;
+  background-color: #593943;
+  border-radius: 4px;
+  transition: background-color .2s ease;
+}
+.hero .hero-links a:hover { background-color: #764e58; padding-bottom: 11px; }
+.hero .hero-links a:focus-visible { outline: 2px solid #f3d8ce !important; outline-offset: 4px; }
+@media (max-width: 540px) {
+  .hero h1 { font-size: clamp(35px, 9vw, 48px); line-height: 1.04; }
+  .hero .hero-links { gap: 9px; font-size: 17px; }
+  .hero .hero-links a { padding: 11px 13px; }
+}
 </style></head>
 <body>
   <header class="topbar"><div class="navwrap"><a class="sitebrand" href="index.html">Mishti Broor<span>.</span></a>
@@ -171,12 +197,12 @@ a:focus-visible {
       <div class="wrap hero-inner">
         <div>
           <p class="eyebrow">Biomedical engineering / Neurotechnology</p>
-          <h1>Engineering with curiosity, <em>and people in mind.</em></h1>
-          <p class="lead">Hi, I'm Mishti, a biomedical engineering master's student at Northwestern. I work across neural sensing, bioelectronics, and medical device development. I'm drawn to practical engineering questions and the people behind them.</p>
+          <h1>Before the data, there's a device. <em>Before the device, there's a person.</em></h1>
+          <p class="lead">Hi, I'm Mishti, a biomedical engineering master's student at Northwestern. I work across neural sensing, bioelectronics, and medical device development.</p>
           <div class="hero-links">
-            <a href="research-projects.html">Explore my work ↗</a>
-            <a href="#about">Get to know me ↓</a>
-            <a href="/docs/mishti-broor-resume.pdf" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
+            <a href="research-projects.html">Explore my work</a>
+            <a href="#about">Get to know me</a>
+            <a href="/docs/mishti-broor-resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
           </div>
         </div>
       </div>
